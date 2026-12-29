@@ -19,21 +19,27 @@ My bachelor’s thesis asked whether Bitcoin functions as money. These days, I'm
 
 ## Featured projects
 
-| Project | What I built | Tools |
+| Project | What I built | Methods & tools |
 | --- | --- | --- |
 | [**pybekks**](https://github.com/BlankerHans/pybekks) | A Python package for fitting BEKK-GARCH models and forecasting covariance matrices, with a C++20 core. | Python, C++, Eigen |
 | [**Neural-BEKK**](https://github.com/BlankerHans/Neural-BEKK) | An out-of-sample comparison of classical, recurrent and hybrid models for forecasting Value at Risk and Expected Shortfall. | PyTorch, R |
+| [**Blink Detection & Gaze Prediction**](https://github.com/BlankerHans/blink_detection) | A University of Göttingen project using deep learning to detect blinks and predict where a person is looking. | Deep learning |
 | [**Bitcoin volatility**](https://github.com/BlankerHans/bachelor_thesis) | An empirical study of Bitcoin as money using an autoregressive distributed lag model to examine volatility. | Python, R |
 
 ### Can a neural network improve a risk forecast?
 
 In my [master’s thesis](https://github.com/BlankerHans/Neural-BEKK#main-findings), three hybrid models had the lowest average loss in the main experiment. But the 90% model confidence set still contained almost every model I tested. That gap between **ranking first** and **convincingly beating a benchmark** is what keeps me interested in forecast evaluation.
 
-## Tools I use
+## Technical Skills
 
-**Modelling** · Python, R, PyTorch, scikit-learn, LightGBM  
-**Data & analytics** · SQL, Polars, pandas, Power BI  
-**Development** · C++20, Eigen, Git, Jupyter
+| Area | Skills |
+| --- | --- |
+| Programming languages | Python, R, C++20, SQL |
+| Financial econometrics | Volatility modelling, covariance forecasting, VaR and Expected Shortfall backtesting |
+| Machine learning | Neural networks (PyTorch), gradient boosting (LightGBM, XGBoost), model evaluation (scikit-learn) |
+| Data analysis & reporting | Polars, pandas, Power BI |
+| Numerical computing | NumPy, Eigen |
+| Development tools | Git, Jupyter |
 
 <details>
 <summary><strong>Try pybekks · Forecast five covariance matrices</strong></summary>
