@@ -90,7 +90,7 @@ Statistical Inference · Neural Networks · Gradient Boosted Decision Trees · G
   <strong> · Forecast five covariance matrices</strong>
 </summary>
 
-Install with `pip install pybekks` and run this example with simulated returns.
+Install with `pip install pybekks` or `uv add pybekks` and run this example with simulated returns.
 
 ```python
 import numpy as np
