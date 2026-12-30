@@ -75,6 +75,12 @@ Statistical Inference · Neural Networks · Gradient Boosted Decision Trees · G
 ![Azure ML](https://img.shields.io/badge/Azure_ML-0078D4?style=flat-square)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
 
+**AI Agent Harnesses**
+
+![OpenCode](https://img.shields.io/badge/OpenCode-171717?style=flat-square&logo=opencode&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-10A37F?style=flat-square)
+![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
+
 <details>
 <summary>
   <strong>Try</strong>
