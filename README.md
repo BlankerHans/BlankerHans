@@ -6,15 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/henning-siept-dinkela/">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" height="28">
-  </a>
-  <a href="https://pypi.org/project/pybekks/">
-    <img alt="pybekks on PyPI" src="https://raw.githubusercontent.com/BlankerHans/pybekks/main/assets/pybekks-badge.svg" height="28">
-  </a>
-  <a href="https://github.com/BlankerHans/Neural-BEKK/blob/main/neural_bekk_masterthesis_dinkela.pdf">
-    <img alt="Master's thesis PDF" src="https://img.shields.io/badge/Master%27s_thesis-PDF-475569?style=for-the-badge" height="28">
-  </a>
+  <a href="https://www.linkedin.com/in/henning-siept-dinkela/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" height="28"></a>
+  <a href="https://pypi.org/project/pybekks/"><img alt="pybekks on PyPI" src="https://raw.githubusercontent.com/BlankerHans/pybekks/main/assets/pybekks-badge.svg" height="28"></a>
+  <a href="https://github.com/BlankerHans/Neural-BEKK/blob/main/neural_bekk_masterthesis_dinkela.pdf"><img alt="Master's thesis PDF" src="https://img.shields.io/badge/Master%27s_thesis-PDF-475569?style=for-the-badge" height="28"></a>
 </p>
 
 ## About me
@@ -84,10 +78,8 @@ Statistical Inference · Neural Networks · Gradient Boosted Decision Trees · G
 <details>
 <summary>
   <strong>Try</strong>
-  <a href="https://github.com/BlankerHans/pybekks">
-    <img src="https://raw.githubusercontent.com/BlankerHans/pybekks/main/assets/pybekks-flat.svg" height="20" alt="pybekks" align="middle">
-  </a>
-  <strong> · Forecast five covariance matrices</strong>
+  <a href="https://github.com/BlankerHans/pybekks"><img src="https://raw.githubusercontent.com/BlankerHans/pybekks/main/assets/pybekks-flat.svg" height="20" alt="pybekks" align="middle"></a>
+  <strong>· Forecast five covariance matrices</strong>
 </summary>
 
 Install with `pip install pybekks` or `uv add pybekks` and run this example with simulated returns.
