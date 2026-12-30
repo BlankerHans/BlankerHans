@@ -38,7 +38,7 @@ Time Series Analysis · Multivariate GARCH · Volatility Forecasting
 Value at Risk · Expected Shortfall · Backtesting
 
 **Statistical & Machine Learning**  
-Statistical Inference · Neural Networks · Gradient Boosting
+Statistical Inference · Neural Networks · Gradient Boosted Decision Trees · Generalized linear models
 
 ## Technology Stack
 
@@ -71,6 +71,7 @@ Statistical Inference · Neural Networks · Gradient Boosting
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Azure ML](https://img.shields.io/badge/Azure_ML-0078D4?style=flat-square)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
 
