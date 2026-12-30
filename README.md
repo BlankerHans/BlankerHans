@@ -29,17 +29,50 @@ My bachelor’s thesis asked whether Bitcoin functions as money. These days, I'm
 ### Can a neural network improve a risk forecast?
 
 In my [master’s thesis](https://github.com/BlankerHans/Neural-BEKK#main-findings), three hybrid models had the lowest average loss in the main experiment. But the 90% model confidence set still contained almost every model I tested. That gap between **ranking first** and **convincingly beating a benchmark** is what keeps me interested in forecast evaluation.
+## Technical Expertise
 
-## Technical Skills
+**Financial Econometrics**  
+Time Series Analysis · Multivariate GARCH · Volatility Forecasting
 
-| Area | Skills |
-| --- | --- |
-| Programming languages | Python, R, C++20, SQL |
-| Financial econometrics | Volatility modelling, covariance forecasting, VaR and Expected Shortfall backtesting |
-| Machine learning | Neural networks (PyTorch), gradient boosting (LightGBM, XGBoost), model evaluation (scikit-learn) |
-| Data analysis & reporting | Polars, pandas, Power BI |
-| Numerical computing | NumPy, Eigen |
-| Development tools | Git, Jupyter |
+**Quantitative Risk Management**  
+Value at Risk · Expected Shortfall · Backtesting
+
+**Statistical & Machine Learning**  
+Statistical Inference · Neural Networks · Gradient Boosting
+
+## Technology Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Scientific Computing**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![Eigen](https://img.shields.io/badge/Eigen-34495E?style=flat-square)
+
+**Machine Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square)
+![XGBoost](https://img.shields.io/badge/XGBoost-006B75?style=flat-square)
+
+**Data Processing**
+
+![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![Azure ML](https://img.shields.io/badge/Azure_ML-0078D4?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
 
 <details>
 <summary><strong>Try pybekks · Forecast five covariance matrices</strong></summary>
