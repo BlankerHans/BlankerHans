@@ -82,7 +82,13 @@ Statistical Inference · Neural Networks · Gradient Boosted Decision Trees · G
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
 
 <details>
-<summary><strong>Try [![pybekks](https://raw.githubusercontent.com/BlankerHans/pybekks/main/assets/pybekks-flat.svg)](https://github.com/BlankerHans/pybekks) · Forecast five covariance matrices</strong></summary>
+<summary>
+  <strong>Try</strong>
+  <a href="https://github.com/BlankerHans/pybekks">
+    <img src="https://raw.githubusercontent.com/BlankerHans/pybekks/main/assets/pybekks-flat.svg" height="20" alt="pybekks" align="middle">
+  </a>
+  <strong> · Forecast five covariance matrices</strong>
+</summary>
 
 Install with `pip install pybekks` and run this example with simulated returns.
 
