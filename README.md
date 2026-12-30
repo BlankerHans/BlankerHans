@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Henning 👋</h1>
+<h1 align="center">Hi, I'm Henning 👋🇩🇪</h1>
 
 <p align="center">
   <strong>Applied Statistics · Financial Econometrics · Machine Learning</strong><br>
