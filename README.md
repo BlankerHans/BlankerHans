@@ -74,6 +74,7 @@ Statistical Inference · Neural Networks · Gradient Boosted Decision Trees · G
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 ![Azure ML](https://img.shields.io/badge/Azure_ML-0078D4?style=flat-square)
 
 **AI Agent Harnesses**
