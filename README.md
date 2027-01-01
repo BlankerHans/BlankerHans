@@ -53,22 +53,22 @@ Statistical Inference · Neural Networks · Gradient Boosted Decision Trees · G
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-![Eigen](https://img.shields.io/badge/Eigen-34495E?style=flat-square)
+![Eigen](https://img.shields.io/badge/Eigen-34495E?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik02IDJIMXYyMGg1di0ySDNWNGgzem0xMiAwaDV2MjBoLTV2LTJoM1Y0aC0zek02IDZoNXY1SDZ6bTcgMGg1djVoLTV6TTYgMTNoNXY1SDZ6bTcgMGg1djVoLTV6Ii8%2BPC9zdmc%2B)
 
 **Machine Learning**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=flat-square)
-![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square)
-![XGBoost](https://img.shields.io/badge/XGBoost-006B75?style=flat-square)
+![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xIDE4QzcgMTggNyAzIDEyIDNTMTcgMTggMjMgMTh2MkgxeiIvPjwvc3ZnPg%3D%3D)
+![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xNCAwIDMgMTRoOGwtMSAxMCAxMS0xNWgtOHoiLz48L3N2Zz4%3D)
+![XGBoost](https://img.shields.io/badge/XGBoost-006B75?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xIDNoNWw2IDcgNi03aDVsLTggOSA4IDloLTVsLTYtNy02IDdIMWw4LTl6Ii8%2BPC9zdmc%2B)
 
 **Data Processing & Analytics**
 
 ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik05IDJoMTR2MjBIOXYtM0gxVjVoOHptNiAydjNoNlY0em0wIDV2Mmg2Vjl6bTAgNHYyaDZ2LTJ6bTAgNHYzaDZ2LTN6TTMgOGwyLjcgNEwzIDE2aDIuNUw3IDEzLjUgOC41IDE2SDExbC0yLjctNEwxMSA4SDguNUw3IDEwLjUgNS41IDh6Ii8%2BPC9zdmc%2B)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjMjIyIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yIDEyaDV2MTBIMnptNy01aDV2MTVIOXptNy02aDV2MjFoLTV6Ii8%2BPC9zdmc%2B)
 
 **Development Tools & Platforms**
 
@@ -76,12 +76,12 @@ Statistical Inference · Neural Networks · Gradient Boosted Decision Trees · G
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![Azure ML](https://img.shields.io/badge/Azure_ML-0078D4?style=flat-square)
+![Azure ML](https://img.shields.io/badge/Azure_ML-0078D4?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xIDIxIDkgM2g1TDYgMjF6bTE0LTE3IDggMTdoLTlsLTUtNWg3bC0zLjUtNnoiLz48L3N2Zz4%3D)
 
 **AI Agent Harnesses**
 
 ![OpenCode](https://img.shields.io/badge/OpenCode-171717?style=flat-square&logo=opencode&logoColor=white)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-10A37F?style=flat-square)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-10A37F?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yIDRsOSA4LTkgOC0yLTIgNy02LTctNnptMTAgMTNoMTF2M0gxMnoiLz48L3N2Zz4%3D)
 ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
 
 <details>
