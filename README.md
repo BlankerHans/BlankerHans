@@ -59,6 +59,7 @@ Statistical Inference · Neural Networks · Gradient Boosted Decision Trees · G
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=flat-square)
 ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square)
 ![XGBoost](https://img.shields.io/badge/XGBoost-006B75?style=flat-square)
 
