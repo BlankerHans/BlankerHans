@@ -62,14 +62,14 @@ Statistical Inference · Neural Networks · Gradient Boosted Decision Trees · G
 ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square)
 ![XGBoost](https://img.shields.io/badge/XGBoost-006B75?style=flat-square)
 
-**Data Processing**
+**Data Processing & Analytics**
 
 ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
 
-**Tools & Platforms**
+**Development Tools & Platforms**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
