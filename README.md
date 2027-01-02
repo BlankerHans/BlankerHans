@@ -78,11 +78,12 @@ Statistical Inference · Neural Networks · Gradient Boosted Decision Trees · G
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 ![Azure ML](https://img.shields.io/badge/Azure_ML-0078D4?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xIDIxIDkgM2g1TDYgMjF6bTE0LTE3IDggMTdoLTlsLTUtNWg3bC0zLjUtNnoiLz48L3N2Zz4%3D)
 
-**AI Agent Harnesses**
+**AI Agent Harnesses & Integrations**
 
 ![OpenCode](https://img.shields.io/badge/OpenCode-171717?style=flat-square&logo=opencode&logoColor=white)
 ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-10A37F?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yIDRsOSA4LTkgOC0yLTIgNy02LTctNnptMTAgMTNoMTF2M0gxMnoiLz48L3N2Zz4%3D)
 ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
+[![MCP](https://img.shields.io/badge/MCP-191919?style=flat-square&logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io/)
 
 <details>
 <summary>
