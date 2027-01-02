@@ -40,6 +40,9 @@ Value at Risk · Expected Shortfall · Backtesting
 **Statistical & Machine Learning**  
 Statistical Inference · Neural Networks · Gradient Boosted Decision Trees · Generalized linear models
 
+**AI Engineering**
+LLM Tool Integration · MCP Server Development · Agentic Workflows
+
 ## Technology Stack
 
 **Languages**
